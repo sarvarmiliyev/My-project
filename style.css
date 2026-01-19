@@ -1,0 +1,25 @@
+/* body{
+   background-color:black 
+}*/
+h1 {
+    color:rgb(0, 0, 0);
+    background-color: rgba(158, 192, 190, 0.904); 
+    text-align: center;
+    font-weight: bold; /* shriftni qalinligi */
+    font-style: italic;
+/*  text-decoration: underline;*/
+/*  text-decoration: line-through; */
+    font-size: 50px;/* 1-1000 */
+}
+hr{
+    color: rebeccapurple
+}
+h2 {
+  color: rgba(red, green, blue, 0.10);
+}
+.box{
+    width: 400px;
+    height: 2 00;
+    background-color: aqua; 
+    
+}
